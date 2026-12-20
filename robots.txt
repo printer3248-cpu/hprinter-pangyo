@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pangyo.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:64f55406a38f62bb9b5184e58644befb6a34d9548f14ce4a006893063893b6ee:ubzIveTGtsxhBV8rQHuYmA==
